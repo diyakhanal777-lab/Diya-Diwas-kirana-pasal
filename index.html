@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A local grocery shopping demo for Diya and Diwas Kirana Pasal in Aarughat, Gorkha.">
+  <title>Home | Diya and Diwas Kirana Pasal</title>
+ 
+<link rel="stylesheet" href="./style.css">
+<script src="./script.js" defer></script>
+<script src="./products.js" defer></script>
+</head>
+<body class="storefront">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" id="store-header"></header>
+<main id="main">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="location-dot"></span> Aarughat, Gorkha, Nepal</p>
+        <h1>Your Everyday Groceries, <em>Just a Click Away!</em></h1>
+        <p>Welcome to Diya and Diwas Kirana Pasal. From pantry staples to household essentials, find what you need at your local kirana pasal.</p>
+        <a class="button" href="./products.html">Shop Now</a>
+      </div>
+      <figure class="hero-photo">
+        <img src="./images/shop.jpg" alt="Illustrative kirana storefront with an open entrance and shelves of groceries">
+        <figcaption>Sample storefront photo</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="container">
+    <section class="section">
+      <div class="section-heading"><h2>Shop by Category</h2><a href="./products.html">All products</a></div>
+      <div class="category-grid" id="categories"></div>
+    </section>
+
+    <section class="section featured">
+      <div class="section-heading"><h2>Featured Products</h2><a href="./products.html">Browse groceries</a></div>
+      <div class="product-grid" id="featured"></div>
+    </section>
+  </div>
+
+  <section class="offers section">
+    <div class="container">
+      <div class="section-heading"><h2>Special Offers</h2></div>
+      <div class="product-grid" id="offers"></div>
+    </div>
+  </section>
+
+  <div class="container section info-grid">
+    <section id="about">
+      <h2>About Us</h2>
+      <p>Welcome to Diya and Diwas Kirana Pasal, your local grocery store in Aarughat, Gorkha. We aim to make everyday grocery shopping simple and convenient by providing essential grocery products to our customers.</p>
+    </section>
+    <section id="contact" class="panel">
+      <h2>Contact Us</h2>
+      <p><strong>Diya and Diwas Kirana Pasal</strong><br>Aarughat, Gorkha, Nepal</p>
+      <p>Phone <span data-phone></span><br>Opening hours <span data-hours></span></p>
+    </section>
+  </div>
+</main>
+  <footer class="site-footer" id="store-footer"></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
+

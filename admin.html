@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A local grocery shopping demo for Diya and Diwas Kirana Pasal in Aarughat, Gorkha.">
+  <title>Admin Dashboard | Diya and Diwas Kirana Pasal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+  <script src="js/admin.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="container admin-header">
+  <strong>Diya and Diwas Kirana Pasal</strong>
+  <button class="button secondary" id="logout" type="button">Log Out</button>
+</div></header>
+<main id="main" class="container page" hidden>
+  <nav class="admin-nav" aria-label="Admin navigation">
+    <a href="#dashboard">Dashboard</a><a href="#manage-products">Products</a>
+    <a href="#discounts">Discounts</a><a href="#orders">Orders</a>
+    <a href="#reviews">Reviews</a><a href="#shop-info">Shop Information</a>
+  </nav>
+  <p id="admin-message" class="form-message" role="status"></p>
+  <section class="admin-view" id="dashboard">
+    <h1>Admin Dashboard</h1>
+    <div class="stat-grid" id="stats"></div>
+    <h2>Recent Orders</h2>
+    <div id="recent-orders"></div>
+  </section>
+
+  <section class="admin-view" id="manage-products" hidden>
+    <div class="section-heading"><h1>Manage Products</h1><button class="button" id="new-product" type="button">Add Product</button></div>
+    <form class="panel" id="product-form" hidden>
+      <h2 id="product-form-title">Add Product</h2>
+      <div class="form-grid">
+        <label>Product name<input name="productName" required></label>
+        <label>Category<select name="category" required></select></label>
+        <label>Price (Rs.)<input name="price" type="number" min="0.01" step="0.01" required></label>
+        <label>Unit<select name="unit"><option>kg</option><option>gram</option><option>litre</option><option>packet</option><option>piece</option><option>bottle</option><option>dozen</option></select></label>
+        <label>Stock quantity<input name="stock" type="number" min="0" step="0.5" required></label>
+        <label>Discount (%)<input name="discount" type="number" min="0" max="100" step="1" value="0" required></label>
+        <label class="wide">Image path or image URL<input name="image" placeholder="images/rice.jpg"><span class="muted">Leave blank to use the category image.</span></label>
+        <label class="wide">Description<textarea name="description" rows="2" required></textarea></label>
+        <label class="check"><input name="featured" type="checkbox"> Featured product</label>
+      </div>
+      <div class="actions">
+        <button class="button" type="submit">Save Product</button>
+        <button class="button secondary" id="cancel-product" type="button">Cancel</button>
+      </div>
+    </form>
+    <div id="product-list"></div>
+  </section>
+
+  <section class="admin-view" id="discounts" hidden>
+    <h1>Manage Discounts</h1>
+    <div id="discount-list"></div>
+  </section>
+  <section class="admin-view" id="orders" hidden>
+    <h1>Manage Orders</h1>
+    <div class="admin-list" id="order-list"></div>
+  </section>
+  <section class="admin-view" id="reviews" hidden>
+    <h1>Manage Reviews</h1>
+    <div class="admin-list" id="review-list"></div>
+  </section>
+  <section class="admin-view" id="shop-info" hidden>
+    <h1>Shop Information</h1>
+    <form class="panel narrow" id="shop-form">
+      <label>Phone number<input name="phone" required></label>
+      <label>Opening hours<input name="hours" required></label>
+      <label>Short shop description<textarea name="description" rows="3" required></textarea></label>
+      <button class="button" type="submit">Save Shop Information</button>
+    </form>
+  </section>
+</main>
+</body>
+</html>

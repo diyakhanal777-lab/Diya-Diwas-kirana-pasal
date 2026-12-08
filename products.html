@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A local grocery shopping demo for Diya and Diwas Kirana Pasal in Aarughat, Gorkha.">
+  <title>Products | Diya and Diwas Kirana Pasal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+  <script src="js/products.js" defer></script>
+</head>
+<body class="storefront">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" id="store-header"></header>
+<main id="main" class="container page">
+  <h1>All Grocery Products</h1>
+  <div class="filters">
+    <label>Search by product name<input id="search" type="search" placeholder="Try rice, tea or noodles"></label>
+    <label>Category<select id="category"><option value="">All Products</option></select></label>
+  </div>
+  <p id="results" class="muted" aria-live="polite"></p>
+  <div class="product-grid" id="products"></div>
+</main>
+  <footer class="site-footer" id="store-footer"></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
+
